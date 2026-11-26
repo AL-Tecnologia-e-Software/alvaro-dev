@@ -24,7 +24,7 @@ head='\n'.join(l for l in head.split('\n') if 'claude:viewport-fit-sides' not in
 open('index.html','w',encoding='utf-8').write(
  '<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n'
  '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
- '<meta name="description" content="Álvaro Leal — Engenheiro de Software e desenvolvedor Front-end (React/TypeScript). Portfólio e contato.">\n'
+ '<meta name="description" content="Álvaro Leal, Engenheiro de Software e desenvolvedor Front-end (React/TypeScript). Portfólio e contato.">\n'
  +head+'\n</head>\n<body>\n'+body.strip()+'\n</body>\n</html>\n')
 PY
 ```
