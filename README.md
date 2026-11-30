@@ -1,30 +1,34 @@
 # alvaro-dev
 
-Landing page pessoal de Álvaro Leal — site estático de uma página, sem back-end.
+Site institucional da **AL Software**, estático, sem back-end e sem build no deploy.
 
-- **`index.html`** — site pronto, auto-contido (deploy). Fontes via Google Fonts; sem build.
-- **`_fragment.html`** — fonte editável; o `index.html` é gerado a partir dela.
+## Rotas
+- `/` → `index.html`: home da AL Software (quem somos, serviços, produtos, processo, contato).
+- `/alvaro/` → `alvaro/index.html`: perfil do fundador (skills, experiência, formação).
 
-## Deploy (Netlify)
-Site estático, sem build.
-- **Via Git**: Netlify → Add new site → Import from Git → repo `alvaro-dev`.
-  Build command: *(vazio)* · Publish directory: `/` (raiz).
-- **Drag & drop**: arraste `index.html` (ou a pasta) na tela do Netlify.
+## Estrutura
+- `src/home.html`, `src/alvaro.html`: fonte editável de cada página.
+- `src/base.css`, `src/base.js`: estilo, tema e contatos compartilhados.
+- `build.py`: gera `index.html` e `alvaro/index.html` (auto-contidos) a partir de `src/`.
 
-Domínio próprio: Netlify → Domain settings.
+Os HTMLs gerados são commitados; o Netlify só serve os arquivos.
 
 ## Editar
-Ajuste o conteúdo/estilo em `_fragment.html` e regenere o `index.html`:
-
 ```bash
-python3 - <<'PY'
-s=open('_fragment.html',encoding='utf-8').read()
-i=s.index('</style>')+len('</style>'); head,body=s[:i],s[i:]
-head='\n'.join(l for l in head.split('\n') if 'claude:viewport-fit-sides' not in l)
-open('index.html','w',encoding='utf-8').write(
- '<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n'
- '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
- '<meta name="description" content="Álvaro Leal, Engenheiro de Software e desenvolvedor Front-end (React/TypeScript). Portfólio e contato.">\n'
- +head+'\n</head>\n<body>\n'+body.strip()+'\n</body>\n</html>\n')
-PY
+# edite src/*, depois:
+python3 build.py
 ```
+
+## Testar local
+```bash
+python3 build.py && python3 -m http.server 8080
+# abra http://localhost:8080/ e http://localhost:8080/alvaro/
+```
+Use o servidor (não `file://`), porque os links são absolutos (`/`, `/alvaro/`).
+
+## Deploy (Netlify)
+- **Via Git**: Add new site → Import from Git → repo `alvaro-dev`.
+  Build command: *(vazio)* · Publish directory: `/` (raiz).
+- **Drag & drop**: arraste a pasta inteira (precisa levar `alvaro/`).
+
+Domínio próprio: Netlify → Domain settings.
