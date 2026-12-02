@@ -1,16 +1,3 @@
-  var CONTACTS = [
-    { k:"E-mail", v:"alvinho.leal@live.com", href:"mailto:alvinho.leal@live.com" },
-    { k:"WhatsApp", v:"(81) 99372-7854", href:"https://wa.me/5581993727854" },
-    { k:"LinkedIn", v:"/in/alvaro-leal", href:"https://linkedin.com/in/alvaro-leal" },
-    { k:"GitHub", v:"@alvarolealdel", href:"https://github.com/alvarolealdel" }
-  ];
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c];});}
-  function fill(id, items, tpl){ var el = document.getElementById(id); if (el) el.innerHTML = items.map(tpl).join(""); }
-
-  fill("contactList", CONTACTS, function(c){
-    return '<a class="crow" href="'+c.href+'" target="_blank" rel="noopener"><span><span class="k">'+esc(c.k)+'</span><br><span class="v">'+esc(c.v)+'</span></span><span class="arr">↗</span></a>';
-  });
-
   document.getElementById("yr").textContent = new Date().getFullYear();
 
   (function(){
@@ -24,3 +11,8 @@
       try { localStorage.setItem(KEY, next); } catch (e) {}
     });
   })();
+
+  /* Guarda o idioma escolhido no switcher (lido pelo script do <head>). */
+  Array.prototype.forEach.call(document.querySelectorAll(".lang a[hreflang]"), function(a){
+    a.addEventListener("click", function(){ try { localStorage.setItem("alLang", a.getAttribute("data-lang")); } catch (e) {} });
+  });

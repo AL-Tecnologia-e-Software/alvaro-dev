@@ -1,0 +1,147 @@
+{
+  "lang": { "code": "pt", "html": "pt-BR", "og": "pt_BR", "label": "PT", "name": "Português", "prefix": "" },
+  "common": {
+    "theme": "TEMA",
+    "theme_aria": "Alternar tema",
+    "lang_aria": "Idioma",
+    "location": "Recife · PE · Brasil",
+    "contact_aria": "Contato"
+  },
+  "meta": {
+    "home": {
+      "title": "AL Software · Desenvolvimento de software sob medida em Recife",
+      "description": "AL Software, estúdio de desenvolvimento de software em Recife. Sistemas web, SaaS, aplicativos mobile e sites sob medida, do protótipo à produção.",
+      "keywords": "desenvolvimento de software, software sob medida, SaaS, aplicativos, sites, React, Java, Spring Boot, Node.js, Recife, Pernambuco"
+    },
+    "alvaro": {
+      "title": "Álvaro Leal · Fundador da AL Software",
+      "description": "Álvaro Leal, fundador da AL Software. Engenheiro de software (React, TypeScript, Java): skills, experiência, projetos e contato.",
+      "keywords": "Álvaro Leal, engenheiro de software, desenvolvedor front-end, React, TypeScript, Recife"
+    },
+    "og_alt": "AL Software: software sob medida, do zero à produção",
+    "org_description": "Estúdio de desenvolvimento de software em Recife: sistemas web, SaaS, aplicativos e sites sob medida.",
+    "job_title": "Engenheiro de Software"
+  },
+  "home": {
+    "nav": { "about": "Quem somos", "services": "Serviços", "products": "Produtos", "founder": "Fundador", "contact": "Contato" },
+    "hero": {
+      "avail": "Estúdio de software · Recife, PE",
+      "h1_html": "Software <em>sob medida</em>, do zero à produção",
+      "intro": "A AL Software cria e opera produtos digitais de ponta a ponta: produto, arquitetura, código, publicação e suporte. Sistemas web, SaaS, aplicativos e sites feitos para durar.",
+      "cta_contact": "Fale com a gente ↓",
+      "cta_products": "Nossos produtos"
+    },
+    "about": {
+      "title": "Quem somos",
+      "lead_html": "Somos um estúdio de desenvolvimento nascido em Recife, que une a experiência de <b>engenharia de produto e consultoria internacional</b> com a prática de construir e manter <b>SaaS próprios em produção</b>.",
+      "pillars": [
+        { "h": "Ponta a ponta", "p": "Do escopo ao deploy, sem repasse entre equipes. Uma única responsabilidade pelo resultado." },
+        { "h": "Produto real", "p": "Operamos nossos próprios sistemas com clientes e pagamentos reais. Sabemos o que importa depois do lançamento." },
+        { "h": "Feito pra durar", "p": "Código tipado, testes automatizados e infraestrutura simples de manter." }
+      ]
+    },
+    "services": {
+      "title": "O que fazemos",
+      "items": [
+        { "h": "Sistemas web & SaaS", "p": "Plataformas sob medida, painéis administrativos e produtos multi-tenant." },
+        { "h": "Aplicativos mobile", "p": "Apps para Android e iOS com React Native, publicados nas lojas." },
+        { "h": "Sites & landing pages", "p": "Páginas rápidas, responsivas e fáceis de manter, com domínio próprio." },
+        { "h": "Pagamentos & integrações", "p": "Checkout, split de pagamentos, Pix, boleto e integrações com APIs de terceiros." },
+        { "h": "Infra & publicação", "p": "Deploy em nuvem (AWS, Netlify e mais), containers com Docker, monitoramento e operação em produção." },
+        { "h": "Consultoria front-end & back-end", "p": "Front-end, back-end e mobile com React, Angular, React Native, Java/Spring Boot, Node.js e outras stacks. Arquitetura, revisão de código, testes automatizados e evolução de legado." }
+      ]
+    },
+    "products": {
+      "title": "Produtos",
+      "more": "Conhecer ↗",
+      "items": [
+        { "n": "Stroly", "tag": "No ar", "live": true, "href": "https://stroly.com.br", "stack": "React · TypeScript · Java · MySQL · AWS", "p": "Plataforma SaaS de inscrições para acampamentos, retiros e eventos de igrejas: formulários configuráveis, controle de vagas, pagamentos e painel administrativo white-label." },
+        { "n": "Pastorly", "tag": "Produto", "stack": "React · Java", "p": "Gestão de gabinete pastoral: agendamento e organização de atendimentos." }
+      ]
+    },
+    "process": {
+      "title": "Como trabalhamos",
+      "steps": [
+        { "h": "Conversa", "p": "Entendemos o problema, o público e o que é sucesso para você." },
+        { "h": "Escopo & protótipo", "p": "Definimos o essencial e validamos com um protótipo antes de codar." },
+        { "h": "Desenvolvimento", "p": "Entregas em ciclos curtos, com versões testáveis ao longo do caminho." },
+        { "h": "Publicação & suporte", "p": "Colocamos no ar e seguimos acompanhando, corrigindo e evoluindo." }
+      ]
+    },
+    "founder": {
+      "title": "Quem faz",
+      "role": "Fundador · Engenheiro de software",
+      "bio": "Mais de 5 anos em front-end com React e TypeScript na engenharia de produto e consultoria da Liferay, para clientes no Brasil e no exterior. Criador do Stroly.",
+      "cta": "Ver perfil completo →"
+    },
+    "contact": { "title": "Contato", "big_html": "Tem um <em>projeto</em> em mente?" }
+  },
+  "alvaro": {
+    "nav": { "about": "Sobre", "skills": "Skills", "exp": "Experiência", "projects": "Projetos", "contact": "Contato" },
+    "hero": {
+      "avail": "Fundador da AL Software",
+      "role": "Engenheiro de software · Front-end · React · TypeScript, Recife, PE",
+      "intro": "Mais de 5 anos construindo interfaces em React e TypeScript, na engenharia de produto e na consultoria da Liferay, para clientes no Brasil e no exterior. Na AL Software, crio e opero produtos SaaS de ponta a ponta.",
+      "cta_contact": "Fale comigo ↓",
+      "cta_company": "Conheça a AL Software →"
+    },
+    "about": {
+      "title": "Sobre",
+      "lead_html": "Engenheiro de software com atuação primária em <b>front-end</b>, de produto a consultoria, com <b>testes automatizados</b> (Jest, Playwright), conteinerização com Docker e entregas em metodologias ágeis. Bacharel em Sistemas de Informação e inglês avançado (C1) para projetos internacionais."
+    },
+    "skills": {
+      "title": "Skills",
+      "groups": [
+        { "h": "Front-end", "t": ["React.js", "JavaScript", "TypeScript", "Angular", "HTML5", "CSS3", "SCSS", "Ionic"] },
+        { "h": "Testes", "t": ["Jest", "Playwright"] },
+        { "h": "Back-end", "t": ["Java", "Node.js", "JSP", "Freemarker"] },
+        { "h": "Plataforma", "t": ["Liferay DXP (OOTB)"] },
+        { "h": "Ferramentas", "t": ["Git", "Docker", "MySQL"] },
+        { "h": "Processos", "t": ["Scrum", "Kanban", "SDLC"] }
+      ]
+    },
+    "exp": {
+      "title": "Experiência",
+      "jobs": [
+        { "role": "Software Engineer", "co": "Liferay Latin America", "dt": "Jul/2021, Atual", "bullets": [
+          "Front-end na engenharia do produto e na consultoria, em projetos de clientes nacionais e no exterior.",
+          "React.js, JavaScript/TypeScript, HTML/CSS, Freemarker e Liferay OOTB, com testes em Jest e Playwright.",
+          "Versionamento com Git, ambientes conteinerizados com Docker e entregas em Scrum/Kanban." ] },
+        { "role": "Fundador & Desenvolvedor", "co": "AL Software", "dt": "2023, Atual", "bullets": [
+          "Empresa própria de desenvolvimento de software. Principal produto: Stroly, plataforma SaaS de inscrições para acampamentos, retiros e eventos de igrejas.",
+          "Produto multi-tenant white-label construído de ponta a ponta: React/TypeScript no front-end, Java/MySQL no back-end, pagamentos, painel administrativo e deploy em AWS.",
+          "Atuação integral, do produto e da arquitetura ao desenvolvimento, publicação e operação em produção." ] },
+        { "role": "Desenvolvedor Front-end · Freelancer", "co": "Igreja24horas", "dt": "Out/2023, Mar/2024", "bullets": [
+          "Manutenção e novas features no site e no aplicativo, com Angular, SCSS e Ionic.",
+          "Migração de versões antigas do Angular/Ionic e correção de bugs em código legado." ] }
+      ]
+    },
+    "projects": {
+      "title": "Projetos",
+      "items": [
+        { "n": "Stroly", "kind": "AL Software", "stack": "React · TypeScript · Java · MySQL", "p": "SaaS multi-tenant white-label para gestão de inscrições de eventos: formulários configuráveis, painel administrativo, controle de vagas e pagamentos." },
+        { "n": "Pastorly", "kind": "AL Software", "stack": "React · Java", "p": "Sistema de gestão de gabinete pastoral, agendamento e organização de atendimentos." },
+        { "n": "Igreja24horas", "kind": "Freelance", "stack": "Angular · Ionic · SCSS", "p": "Features e manutenção no site e no app, com migração de versões e correção de legado." },
+        { "n": "Liferay", "kind": "Produto & consultoria", "stack": "React · TypeScript · Freemarker", "p": "Front-end na engenharia do produto e consultoria em projetos de clientes nacionais e internacionais." }
+      ]
+    },
+    "facts": {
+      "title_html": "Formação &amp; Mais",
+      "edu_h": "Formação",
+      "degree": "Bacharelado em Sistemas de Informação",
+      "school": "UNINASSAU · concluído em 2017.2",
+      "langs_h": "Idiomas",
+      "langs": [["Português", "Nativo"], ["Inglês", "Avançado · C1"], ["Espanhol", "Intermediário"]],
+      "certs_h": "Certificações",
+      "certs": [
+        ["Inglês Avançado (C1)", "Minds English School"],
+        ["Academias Java e Python", "Fuctura Tecnologia"],
+        ["React, JavaScript, TypeScript, Next.js", "Origamid"],
+        ["React, JavaScript, Node.js", "IGTI"],
+        ["JavaScript, Node.js", "Rocketseat"],
+        ["Jest", "Fábio Vedovelli"]
+      ]
+    },
+    "contact": { "title": "Contato", "big_html": "Bora <em>construir</em> algo?" }
+  }
+}

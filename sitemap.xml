@@ -1,5 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://al-software.com/</loc></url>
-  <url><loc>https://al-software.com/alvaro/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://al-software.com/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://al-software.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://al-software.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://al-software.com/es/"/>
+  </url>
+  <url>
+    <loc>https://al-software.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://al-software.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://al-software.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://al-software.com/es/"/>
+  </url>
+  <url>
+    <loc>https://al-software.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://al-software.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://al-software.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://al-software.com/es/"/>
+  </url>
+  <url>
+    <loc>https://al-software.com/alvaro/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://al-software.com/alvaro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://al-software.com/en/alvaro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://al-software.com/es/alvaro/"/>
+  </url>
+  <url>
+    <loc>https://al-software.com/en/alvaro/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://al-software.com/alvaro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://al-software.com/en/alvaro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://al-software.com/es/alvaro/"/>
+  </url>
+  <url>
+    <loc>https://al-software.com/es/alvaro/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://al-software.com/alvaro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://al-software.com/en/alvaro/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://al-software.com/es/alvaro/"/>
+  </url>
 </urlset>

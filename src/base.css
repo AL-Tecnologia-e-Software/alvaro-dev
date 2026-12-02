@@ -37,7 +37,14 @@
   .barnav a { font-family: var(--mono); font-size: 0.74rem; font-weight: 500; text-decoration: none; padding: 0.35rem 0.5rem; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
   .barnav a:hover { background: var(--ink); color: var(--paper); }
   .tbtn { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; border: 2.5px solid var(--line); background: var(--panel); color: var(--ink); padding: 0.3rem 0.55rem; cursor: pointer; text-transform: uppercase; }
-  @media (max-width: 720px) { .barnav a.hideable { display: none; } }
+  @media (max-width: 860px) { .barnav a.hideable { display: none; } }
+  @media (max-width: 480px) { .barnav a.hidesm { display: none; } }
+
+  /* language switcher */
+  .lang { display: flex; border: 2.5px solid var(--line); }
+  .barnav .lang a { font-weight: 700; font-size: 0.7rem; padding: 0.28rem 0.42rem; letter-spacing: 0.02em; }
+  .barnav .lang a + a { border-left: 2.5px solid var(--line); }
+  .barnav .lang a[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
 
   /* hero */
   .hero { padding-block: clamp(2.5rem, 7vw, 4.5rem) clamp(2rem, 5vw, 3rem); border-bottom: 3px solid var(--line); }

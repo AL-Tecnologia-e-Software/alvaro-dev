@@ -42,109 +42,73 @@
 </style>
 
 <div class="bar"><div class="wrap bar__in">
-  <a class="brand" href="/"><b>AL</b> SOFTWARE</a>
+  <a class="brand" href="{{!home_url}}"><b>AL</b> SOFTWARE</a>
   <nav class="barnav">
-    <a class="hideable" href="#quem-somos">Quem somos</a>
-    <a class="hideable" href="#servicos">Serviços</a>
-    <a class="hideable" href="#produtos">Produtos</a>
-    <a class="hideable" href="/alvaro/">Fundador</a>
-    <a href="#contato">Contato</a>
-    <button class="tbtn" id="theme" type="button" aria-label="Alternar tema">TEMA</button>
+    <a class="hideable" href="#quem-somos">{{home.nav.about}}</a>
+    <a class="hideable" href="#servicos">{{home.nav.services}}</a>
+    <a class="hideable" href="#produtos">{{home.nav.products}}</a>
+    <a class="hideable" href="{{!alvaro_url}}">{{home.nav.founder}}</a>
+    <a class="hidesm" href="#contato">{{home.nav.contact}}</a>
+    {{!langswitch}}
+    <button class="tbtn" id="theme" type="button" aria-label="{{common.theme_aria}}">{{common.theme}}</button>
   </nav>
 </div></div>
 
 <header class="hero"><div class="wrap">
-  <span class="avail"><span class="blip"></span>Estúdio de software · Recife, PE</span>
-  <h1>Software <em>sob medida</em>, do zero à produção</h1>
-  <p class="intro">A AL Software cria e opera produtos digitais de ponta a ponta: produto, arquitetura, código, publicação e suporte. Sistemas web, SaaS, aplicativos e sites feitos para durar.</p>
+  <span class="avail"><span class="blip"></span>{{home.hero.avail}}</span>
+  <h1>{{home.hero.h1_html}}</h1>
+  <p class="intro">{{home.hero.intro}}</p>
   <div class="cta">
-    <a class="btn solid" href="#contato">Fale com a gente ↓</a>
-    <a class="btn" href="#produtos">Nossos produtos</a>
+    <a class="btn solid" href="#contato">{{home.hero.cta_contact}}</a>
+    <a class="btn" href="#produtos">{{home.hero.cta_products}}</a>
   </div>
 </div></header>
 
 <main>
   <section class="blk" id="quem-somos"><div class="wrap">
-    <div class="shead"><span class="n">01</span><h2>Quem somos</h2><span class="rule"></span></div>
-    <p class="lead">Somos um estúdio de desenvolvimento nascido em Recife, que une a experiência de <b>engenharia de produto e consultoria internacional</b> com a prática de construir e manter <b>SaaS próprios em produção</b>.</p>
-    <div class="pillars">
-      <div class="pillar"><h3>Ponta a ponta</h3><p>Do escopo ao deploy, sem repasse entre equipes. Uma única responsabilidade pelo resultado.</p></div>
-      <div class="pillar"><h3>Produto real</h3><p>Operamos nossos próprios sistemas com clientes e pagamentos reais. Sabemos o que importa depois do lançamento.</p></div>
-      <div class="pillar"><h3>Feito pra durar</h3><p>Código tipado, testes automatizados e infraestrutura simples de manter.</p></div>
-    </div>
+    <div class="shead"><span class="n">01</span><h2>{{home.about.title}}</h2><span class="rule"></span></div>
+    <p class="lead">{{home.about.lead_html}}</p>
+    <div class="pillars">{{!pillars}}</div>
   </div></section>
 
   <section class="blk" id="servicos"><div class="wrap">
-    <div class="shead"><span class="n">02</span><h2>O que fazemos</h2><span class="rule"></span></div>
-    <div class="services" id="svcGrid"></div>
+    <div class="shead"><span class="n">02</span><h2>{{home.services.title}}</h2><span class="rule"></span></div>
+    <div class="services">{{!services}}</div>
   </div></section>
 
   <section class="blk" id="produtos"><div class="wrap">
-    <div class="shead"><span class="n">03</span><h2>Produtos</h2><span class="rule"></span></div>
-    <div class="products" id="prodGrid"></div>
+    <div class="shead"><span class="n">03</span><h2>{{home.products.title}}</h2><span class="rule"></span></div>
+    <div class="products">{{!products}}</div>
   </div></section>
 
   <section class="blk" id="processo"><div class="wrap">
-    <div class="shead"><span class="n">04</span><h2>Como trabalhamos</h2><span class="rule"></span></div>
-    <ol class="steps" id="stepList"></ol>
+    <div class="shead"><span class="n">04</span><h2>{{home.process.title}}</h2><span class="rule"></span></div>
+    <ol class="steps">{{!steps}}</ol>
   </div></section>
 
   <section class="blk" id="fundador"><div class="wrap">
-    <div class="shead"><span class="n">05</span><h2>Quem faz</h2><span class="rule"></span></div>
+    <div class="shead"><span class="n">05</span><h2>{{home.founder.title}}</h2><span class="rule"></span></div>
     <div class="founder">
       <div class="mono" aria-hidden="true">AL</div>
       <div>
         <h3>Álvaro Leal</h3>
-        <div class="r">Fundador · Engenheiro de software</div>
-        <p>Mais de 5 anos em front-end com React e TypeScript na engenharia de produto e consultoria da Liferay, para clientes no Brasil e no exterior. Criador do Stroly.</p>
-        <a class="btn" href="/alvaro/">Ver perfil completo →</a>
+        <div class="r">{{home.founder.role}}</div>
+        <p>{{home.founder.bio}}</p>
+        <a class="btn" href="{{!alvaro_url}}">{{home.founder.cta}}</a>
       </div>
     </div>
   </div></section>
 
   <section class="blk contact" id="contato"><div class="wrap">
-    <div class="shead"><span class="n">06</span><h2>Contato</h2><span class="rule"></span></div>
-    <h2 class="big">Tem um <em>projeto</em> em mente?</h2>
-    <div class="clist" id="contactList"></div>
+    <div class="shead"><span class="n">06</span><h2>{{home.contact.title}}</h2><span class="rule"></span></div>
+    <h2 class="big">{{home.contact.big_html}}</h2>
+    <div class="clist">{{!contacts}}</div>
   </div></section>
 </main>
 
 <footer><div class="wrap foot">
-  <span>© <span id="yr"></span> AL Software</span>
-  <span>Recife · PE · Brasil</span>
+  <span>© <span id="yr">2026</span> AL Software</span>
+  <span>{{common.location}}</span>
 </div></footer>
 
-<script>
-  var SERVICES = [
-    { h:"Sistemas web & SaaS", p:"Plataformas sob medida, painéis administrativos e produtos multi-tenant." },
-    { h:"Aplicativos mobile", p:"Apps para Android e iOS com React Native, publicados nas lojas." },
-    { h:"Sites & landing pages", p:"Páginas rápidas, responsivas e fáceis de manter, com domínio próprio." },
-    { h:"Pagamentos & integrações", p:"Checkout, split de pagamentos, Pix, boleto e integrações com APIs de terceiros." },
-    { h:"Infra & publicação", p:"Deploy em nuvem (AWS, Netlify e mais), containers com Docker, monitoramento e operação em produção." },
-    { h:"Consultoria front-end & back-end", p:"Front-end, back-end e mobile com React, Angular, React Native, Java/Spring Boot, Node.js e outras stacks. Arquitetura, revisão de código, testes automatizados e evolução de legado." }
-  ];
-  var PRODUCTS = [
-    { n:"Stroly", tag:"No ar", live:true, p:"Plataforma SaaS de inscrições para acampamentos, retiros e eventos de igrejas: formulários configuráveis, controle de vagas, pagamentos e painel administrativo white-label.", stack:"React · TypeScript · Java · MySQL · AWS", href:"https://stroly.com.br" },
-    { n:"Pastorly", tag:"Produto", p:"Gestão de gabinete pastoral: agendamento e organização de atendimentos.", stack:"React · Java" }
-  ];
-  var STEPS = [
-    { h:"Conversa", p:"Entendemos o problema, o público e o que é sucesso para você." },
-    { h:"Escopo & protótipo", p:"Definimos o essencial e validamos com um protótipo antes de codar." },
-    { h:"Desenvolvimento", p:"Entregas em ciclos curtos, com versões testáveis ao longo do caminho." },
-    { h:"Publicação & suporte", p:"Colocamos no ar e seguimos acompanhando, corrigindo e evoluindo." }
-  ];
-</script>
 <!-- BASE_JS -->
-<script>
-  fill("svcGrid", SERVICES, function(s, i){
-    return '<div class="svc"><span class="i">'+String(i+1).padStart(2,"0")+'</span><h3>'+esc(s.h)+'</h3><p>'+esc(s.p)+'</p></div>';
-  });
-  fill("prodGrid", PRODUCTS, function(p){
-    return '<div class="prod"><div class="prod__h"><h3>'+esc(p.n)+'</h3><span class="tag'+(p.live?' live':'')+'">'+esc(p.tag)+'</span></div>'
-      +'<p>'+esc(p.p)+'</p><div class="stack">'+esc(p.stack)+'</div>'
-      +(p.href?'<a class="more" href="'+p.href+'" target="_blank" rel="noopener">Conhecer ↗</a>':'')+'</div>';
-  });
-  fill("stepList", STEPS, function(s, i){
-    return '<li class="step"><div class="k">'+(i+1)+'</div><h3>'+esc(s.h)+'</h3><p>'+esc(s.p)+'</p></li>';
-  });
-</script>

@@ -1,0 +1,147 @@
+{
+  "lang": { "code": "en", "html": "en", "og": "en_US", "label": "EN", "name": "English", "prefix": "/en" },
+  "common": {
+    "theme": "THEME",
+    "theme_aria": "Toggle theme",
+    "lang_aria": "Language",
+    "location": "Recife · PE · Brazil",
+    "contact_aria": "Contact"
+  },
+  "meta": {
+    "home": {
+      "title": "AL Software · Custom software development from Recife, Brazil",
+      "description": "AL Software, a software development studio in Recife, Brazil. Custom web systems, SaaS, mobile apps and websites, from prototype to production.",
+      "keywords": "software development, custom software, SaaS, mobile apps, websites, React, Java, Spring Boot, Node.js, Brazil, nearshore"
+    },
+    "alvaro": {
+      "title": "Álvaro Leal · Founder of AL Software",
+      "description": "Álvaro Leal, founder of AL Software. Software engineer (React, TypeScript, Java): skills, experience, projects and contact.",
+      "keywords": "Álvaro Leal, software engineer, front-end developer, React, TypeScript, Brazil"
+    },
+    "og_alt": "AL Software: custom software, from zero to production",
+    "org_description": "Software development studio in Recife, Brazil: custom web systems, SaaS, apps and websites.",
+    "job_title": "Software Engineer"
+  },
+  "home": {
+    "nav": { "about": "About us", "services": "Services", "products": "Products", "founder": "Founder", "contact": "Contact" },
+    "hero": {
+      "avail": "Software studio · Recife, Brazil",
+      "h1_html": "Custom <em>software</em>, from zero to production",
+      "intro": "AL Software builds and runs digital products end to end: product, architecture, code, release and support. Web systems, SaaS, apps and websites built to last.",
+      "cta_contact": "Talk to us ↓",
+      "cta_products": "Our products"
+    },
+    "about": {
+      "title": "About us",
+      "lead_html": "We are a software studio born in Recife, Brazil, combining experience in <b>product engineering and international consulting</b> with the practice of building and running <b>our own SaaS in production</b>.",
+      "pillars": [
+        { "h": "End to end", "p": "From scope to deploy, with no hand-offs between teams. One single owner of the result." },
+        { "h": "Real product", "p": "We run our own systems with real customers and real payments. We know what matters after launch." },
+        { "h": "Built to last", "p": "Typed code, automated tests and infrastructure that is simple to maintain." }
+      ]
+    },
+    "services": {
+      "title": "What we do",
+      "items": [
+        { "h": "Web systems & SaaS", "p": "Custom platforms, admin dashboards and multi-tenant products." },
+        { "h": "Mobile apps", "p": "Android and iOS apps with React Native, published to the stores." },
+        { "h": "Websites & landing pages", "p": "Fast, responsive pages that are easy to maintain, on your own domain." },
+        { "h": "Payments & integrations", "p": "Checkout, payment splits, Pix, boleto and third-party API integrations." },
+        { "h": "Infrastructure & release", "p": "Cloud deployment (AWS, Netlify and more), Docker containers, monitoring and production operations." },
+        { "h": "Front-end & back-end consulting", "p": "Front-end, back-end and mobile with React, Angular, React Native, Java/Spring Boot, Node.js and other stacks. Architecture, code review, automated tests and legacy modernization." }
+      ]
+    },
+    "products": {
+      "title": "Products",
+      "more": "Learn more ↗",
+      "items": [
+        { "n": "Stroly", "tag": "Live", "live": true, "href": "https://stroly.com.br", "stack": "React · TypeScript · Java · MySQL · AWS", "p": "SaaS platform for church camp, retreat and event registrations: configurable forms, capacity control, payments and a white-label admin panel." },
+        { "n": "Pastorly", "tag": "Product", "stack": "React · Java", "p": "Pastoral office management: scheduling and organization of appointments." }
+      ]
+    },
+    "process": {
+      "title": "How we work",
+      "steps": [
+        { "h": "Conversation", "p": "We understand the problem, the audience and what success means to you." },
+        { "h": "Scope & prototype", "p": "We define the essentials and validate them with a prototype before writing code." },
+        { "h": "Development", "p": "Short delivery cycles, with testable versions along the way." },
+        { "h": "Release & support", "p": "We put it live and keep monitoring, fixing and improving." }
+      ]
+    },
+    "founder": {
+      "title": "Who builds it",
+      "role": "Founder · Software engineer",
+      "bio": "Over 5 years in front-end with React and TypeScript in product engineering and consulting at Liferay, for clients in Brazil and abroad. Creator of Stroly.",
+      "cta": "See full profile →"
+    },
+    "contact": { "title": "Contact", "big_html": "Got a <em>project</em> in mind?" }
+  },
+  "alvaro": {
+    "nav": { "about": "About", "skills": "Skills", "exp": "Experience", "projects": "Projects", "contact": "Contact" },
+    "hero": {
+      "avail": "Founder of AL Software",
+      "role": "Software engineer · Front-end · React · TypeScript, Recife, Brazil",
+      "intro": "Over 5 years building interfaces with React and TypeScript, in product engineering and consulting at Liferay, for clients in Brazil and abroad. At AL Software, I build and run SaaS products end to end.",
+      "cta_contact": "Contact me ↓",
+      "cta_company": "Meet AL Software →"
+    },
+    "about": {
+      "title": "About",
+      "lead_html": "Software engineer focused primarily on <b>front-end</b>, from product to consulting, with <b>automated testing</b> (Jest, Playwright), containerization with Docker and agile delivery. Bachelor's degree in Information Systems and advanced English (C1) for international projects."
+    },
+    "skills": {
+      "title": "Skills",
+      "groups": [
+        { "h": "Front-end", "t": ["React.js", "JavaScript", "TypeScript", "Angular", "HTML5", "CSS3", "SCSS", "Ionic"] },
+        { "h": "Testing", "t": ["Jest", "Playwright"] },
+        { "h": "Back-end", "t": ["Java", "Node.js", "JSP", "Freemarker"] },
+        { "h": "Platform", "t": ["Liferay DXP (OOTB)"] },
+        { "h": "Tools", "t": ["Git", "Docker", "MySQL"] },
+        { "h": "Processes", "t": ["Scrum", "Kanban", "SDLC"] }
+      ]
+    },
+    "exp": {
+      "title": "Experience",
+      "jobs": [
+        { "role": "Software Engineer", "co": "Liferay Latin America", "dt": "Jul 2021, Present", "bullets": [
+          "Front-end in product engineering and consulting, on projects for clients in Brazil and abroad.",
+          "React.js, JavaScript/TypeScript, HTML/CSS, Freemarker and Liferay OOTB, with tests in Jest and Playwright.",
+          "Version control with Git, containerized environments with Docker and Scrum/Kanban delivery." ] },
+        { "role": "Founder & Developer", "co": "AL Software", "dt": "2023, Present", "bullets": [
+          "My own software development company. Main product: Stroly, a SaaS platform for church camp, retreat and event registrations.",
+          "Multi-tenant white-label product built end to end: React/TypeScript on the front-end, Java/MySQL on the back-end, payments, admin panel and AWS deployment.",
+          "Full ownership, from product and architecture to development, release and production operations." ] },
+        { "role": "Front-end Developer · Freelancer", "co": "Igreja24horas", "dt": "Oct 2023, Mar 2024", "bullets": [
+          "Maintenance and new features on the website and app, with Angular, SCSS and Ionic.",
+          "Migration from old Angular/Ionic versions and bug fixing in legacy code." ] }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "items": [
+        { "n": "Stroly", "kind": "AL Software", "stack": "React · TypeScript · Java · MySQL", "p": "Multi-tenant white-label SaaS for event registration management: configurable forms, admin panel, capacity control and payments." },
+        { "n": "Pastorly", "kind": "AL Software", "stack": "React · Java", "p": "Pastoral office management system, scheduling and organization of appointments." },
+        { "n": "Igreja24horas", "kind": "Freelance", "stack": "Angular · Ionic · SCSS", "p": "Features and maintenance on the website and app, with version migrations and legacy fixes." },
+        { "n": "Liferay", "kind": "Product & consulting", "stack": "React · TypeScript · Freemarker", "p": "Front-end in product engineering and consulting on projects for clients in Brazil and abroad." }
+      ]
+    },
+    "facts": {
+      "title_html": "Education &amp; More",
+      "edu_h": "Education",
+      "degree": "Bachelor's degree in Information Systems",
+      "school": "UNINASSAU · completed in 2017",
+      "langs_h": "Languages",
+      "langs": [["Portuguese", "Native"], ["English", "Advanced · C1"], ["Spanish", "Intermediate"]],
+      "certs_h": "Certifications",
+      "certs": [
+        ["Advanced English (C1)", "Minds English School"],
+        ["Java and Python Academies", "Fuctura Tecnologia"],
+        ["React, JavaScript, TypeScript, Next.js", "Origamid"],
+        ["React, JavaScript, Node.js", "IGTI"],
+        ["JavaScript, Node.js", "Rocketseat"],
+        ["Jest", "Fábio Vedovelli"]
+      ]
+    },
+    "contact": { "title": "Contact", "big_html": "Let's <em>build</em> something" }
+  }
+}

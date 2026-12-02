@@ -9,6 +9,10 @@
 <meta name="author" content="Álvaro Leal">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://al-software.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://al-software.com/">
+<link rel="alternate" hreflang="en" href="https://al-software.com/en/">
+<link rel="alternate" hreflang="es" href="https://al-software.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://al-software.com/">
 <meta name="theme-color" content="#f1efe6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#140f11" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -18,6 +22,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AL Software">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
 <meta property="og:url" content="https://al-software.com/">
 <meta property="og:title" content="AL Software · Desenvolvimento de software sob medida em Recife">
 <meta property="og:description" content="AL Software, estúdio de desenvolvimento de software em Recife. Sistemas web, SaaS, aplicativos mobile e sites sob medida, do protótipo à produção.">
@@ -30,7 +36,8 @@
 <meta name="twitter:title" content="AL Software · Desenvolvimento de software sob medida em Recife">
 <meta name="twitter:description" content="AL Software, estúdio de desenvolvimento de software em Recife. Sistemas web, SaaS, aplicativos mobile e sites sob medida, do protótipo à produção.">
 <meta name="twitter:image" content="https://al-software.com/assets/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://al-software.com/#org", "name": "AL Software", "url": "https://al-software.com/", "logo": "https://al-software.com/assets/icon-512.png", "image": "https://al-software.com/assets/og.png", "description": "Estúdio de desenvolvimento de software em Recife: sistemas web, SaaS, aplicativos e sites sob medida.", "email": "alvinho.leal@live.com", "telephone": "+55-81-99372-7854", "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "areaServed": "BR", "founder": {"@id": "https://al-software.com/alvaro/#person"}, "sameAs": ["https://github.com/AL-Tecnologia-e-Software"]}, {"@type": "Person", "@id": "https://al-software.com/alvaro/#person", "name": "Álvaro Leal de Lima", "alternateName": "Álvaro Leal", "url": "https://al-software.com/alvaro/", "jobTitle": "Engenheiro de Software", "worksFor": {"@id": "https://al-software.com/#org"}, "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "knowsAbout": ["React", "TypeScript", "Angular", "React Native", "Java", "Spring Boot", "Node.js", "Liferay DXP", "Jest", "Playwright"], "sameAs": ["https://linkedin.com/in/alvaro-leal", "https://github.com/alvarolealdel"]}, {"@type": "WebSite", "@id": "https://al-software.com/#site", "name": "AL Software", "url": "https://al-software.com/", "inLanguage": "pt-BR", "publisher": {"@id": "https://al-software.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://al-software.com/#org", "name": "AL Software", "url": "https://al-software.com/", "logo": "https://al-software.com/assets/icon-512.png", "image": "https://al-software.com/assets/og.png", "description": "Estúdio de desenvolvimento de software em Recife: sistemas web, SaaS, aplicativos e sites sob medida.", "email": "alvinho.leal@live.com", "telephone": "+55-81-99372-7854", "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "areaServed": "Worldwide", "founder": {"@id": "https://al-software.com/alvaro/#person"}, "sameAs": ["https://github.com/AL-Tecnologia-e-Software"]}, {"@type": "Person", "@id": "https://al-software.com/alvaro/#person", "name": "Álvaro Leal de Lima", "alternateName": "Álvaro Leal", "url": "https://al-software.com/alvaro/", "jobTitle": "Engenheiro de Software", "worksFor": {"@id": "https://al-software.com/#org"}, "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "knowsLanguage": ["pt", "en", "es"], "knowsAbout": ["React", "TypeScript", "Angular", "React Native", "Java", "Spring Boot", "Node.js", "Liferay DXP", "Jest", "Playwright"], "sameAs": ["https://linkedin.com/in/alvaro-leal", "https://github.com/alvarolealdel"]}, {"@type": "WebSite", "@id": "https://al-software.com/#site", "name": "AL Software", "url": "https://al-software.com/", "inLanguage": ["pt-BR", "en", "es"], "publisher": {"@id": "https://al-software.com/#org"}}]}</script>
+<script>(function(){try{var l=localStorage.getItem('alLang'),p=location.pathname;if((l==='en'||l==='es')&&!/^\/(en|es)(\/|$)/.test(p))location.replace('/'+l+p+location.hash);}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -74,7 +81,14 @@
   .barnav a { font-family: var(--mono); font-size: 0.74rem; font-weight: 500; text-decoration: none; padding: 0.35rem 0.5rem; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
   .barnav a:hover { background: var(--ink); color: var(--paper); }
   .tbtn { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; border: 2.5px solid var(--line); background: var(--panel); color: var(--ink); padding: 0.3rem 0.55rem; cursor: pointer; text-transform: uppercase; }
-  @media (max-width: 720px) { .barnav a.hideable { display: none; } }
+  @media (max-width: 860px) { .barnav a.hideable { display: none; } }
+  @media (max-width: 480px) { .barnav a.hidesm { display: none; } }
+
+  /* language switcher */
+  .lang { display: flex; border: 2.5px solid var(--line); }
+  .barnav .lang a { font-weight: 700; font-size: 0.7rem; padding: 0.28rem 0.42rem; letter-spacing: 0.02em; }
+  .barnav .lang a + a { border-left: 2.5px solid var(--line); }
+  .barnav .lang a[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
 
   /* hero */
   .hero { padding-block: clamp(2.5rem, 7vw, 4.5rem) clamp(2rem, 5vw, 3rem); border-bottom: 3px solid var(--line); }
@@ -165,7 +179,8 @@
     <a class="hideable" href="#servicos">Serviços</a>
     <a class="hideable" href="#produtos">Produtos</a>
     <a class="hideable" href="/alvaro/">Fundador</a>
-    <a href="#contato">Contato</a>
+    <a class="hidesm" href="#contato">Contato</a>
+    <span class="lang" role="group" aria-label="Idioma"><a href="/" hreflang="pt-BR" lang="pt-BR" data-lang="pt" title="Português" aria-current="true">PT</a><a href="/en/" hreflang="en" lang="en" data-lang="en" title="English">EN</a><a href="/es/" hreflang="es" lang="es" data-lang="es" title="Español">ES</a></span>
     <button class="tbtn" id="theme" type="button" aria-label="Alternar tema">TEMA</button>
   </nav>
 </div></div>
@@ -184,26 +199,22 @@
   <section class="blk" id="quem-somos"><div class="wrap">
     <div class="shead"><span class="n">01</span><h2>Quem somos</h2><span class="rule"></span></div>
     <p class="lead">Somos um estúdio de desenvolvimento nascido em Recife, que une a experiência de <b>engenharia de produto e consultoria internacional</b> com a prática de construir e manter <b>SaaS próprios em produção</b>.</p>
-    <div class="pillars">
-      <div class="pillar"><h3>Ponta a ponta</h3><p>Do escopo ao deploy, sem repasse entre equipes. Uma única responsabilidade pelo resultado.</p></div>
-      <div class="pillar"><h3>Produto real</h3><p>Operamos nossos próprios sistemas com clientes e pagamentos reais. Sabemos o que importa depois do lançamento.</p></div>
-      <div class="pillar"><h3>Feito pra durar</h3><p>Código tipado, testes automatizados e infraestrutura simples de manter.</p></div>
-    </div>
+    <div class="pillars"><div class="pillar"><h3>Ponta a ponta</h3><p>Do escopo ao deploy, sem repasse entre equipes. Uma única responsabilidade pelo resultado.</p></div><div class="pillar"><h3>Produto real</h3><p>Operamos nossos próprios sistemas com clientes e pagamentos reais. Sabemos o que importa depois do lançamento.</p></div><div class="pillar"><h3>Feito pra durar</h3><p>Código tipado, testes automatizados e infraestrutura simples de manter.</p></div></div>
   </div></section>
 
   <section class="blk" id="servicos"><div class="wrap">
     <div class="shead"><span class="n">02</span><h2>O que fazemos</h2><span class="rule"></span></div>
-    <div class="services" id="svcGrid"></div>
+    <div class="services"><div class="svc"><span class="i">01</span><h3>Sistemas web &amp; SaaS</h3><p>Plataformas sob medida, painéis administrativos e produtos multi-tenant.</p></div><div class="svc"><span class="i">02</span><h3>Aplicativos mobile</h3><p>Apps para Android e iOS com React Native, publicados nas lojas.</p></div><div class="svc"><span class="i">03</span><h3>Sites &amp; landing pages</h3><p>Páginas rápidas, responsivas e fáceis de manter, com domínio próprio.</p></div><div class="svc"><span class="i">04</span><h3>Pagamentos &amp; integrações</h3><p>Checkout, split de pagamentos, Pix, boleto e integrações com APIs de terceiros.</p></div><div class="svc"><span class="i">05</span><h3>Infra &amp; publicação</h3><p>Deploy em nuvem (AWS, Netlify e mais), containers com Docker, monitoramento e operação em produção.</p></div><div class="svc"><span class="i">06</span><h3>Consultoria front-end &amp; back-end</h3><p>Front-end, back-end e mobile com React, Angular, React Native, Java/Spring Boot, Node.js e outras stacks. Arquitetura, revisão de código, testes automatizados e evolução de legado.</p></div></div>
   </div></section>
 
   <section class="blk" id="produtos"><div class="wrap">
     <div class="shead"><span class="n">03</span><h2>Produtos</h2><span class="rule"></span></div>
-    <div class="products" id="prodGrid"></div>
+    <div class="products"><div class="prod"><div class="prod__h"><h3>Stroly</h3><span class="tag live">No ar</span></div><p>Plataforma SaaS de inscrições para acampamentos, retiros e eventos de igrejas: formulários configuráveis, controle de vagas, pagamentos e painel administrativo white-label.</p><div class="stack">React · TypeScript · Java · MySQL · AWS</div><a class="more" href="https://stroly.com.br" target="_blank" rel="noopener">Conhecer ↗</a></div><div class="prod"><div class="prod__h"><h3>Pastorly</h3><span class="tag">Produto</span></div><p>Gestão de gabinete pastoral: agendamento e organização de atendimentos.</p><div class="stack">React · Java</div></div></div>
   </div></section>
 
   <section class="blk" id="processo"><div class="wrap">
     <div class="shead"><span class="n">04</span><h2>Como trabalhamos</h2><span class="rule"></span></div>
-    <ol class="steps" id="stepList"></ol>
+    <ol class="steps"><li class="step"><div class="k">1</div><h3>Conversa</h3><p>Entendemos o problema, o público e o que é sucesso para você.</p></li><li class="step"><div class="k">2</div><h3>Escopo &amp; protótipo</h3><p>Definimos o essencial e validamos com um protótipo antes de codar.</p></li><li class="step"><div class="k">3</div><h3>Desenvolvimento</h3><p>Entregas em ciclos curtos, com versões testáveis ao longo do caminho.</p></li><li class="step"><div class="k">4</div><h3>Publicação &amp; suporte</h3><p>Colocamos no ar e seguimos acompanhando, corrigindo e evoluindo.</p></li></ol>
   </div></section>
 
   <section class="blk" id="fundador"><div class="wrap">
@@ -222,49 +233,16 @@
   <section class="blk contact" id="contato"><div class="wrap">
     <div class="shead"><span class="n">06</span><h2>Contato</h2><span class="rule"></span></div>
     <h2 class="big">Tem um <em>projeto</em> em mente?</h2>
-    <div class="clist" id="contactList"></div>
+    <div class="clist"><a class="crow" href="mailto:alvinho.leal@live.com" target="_blank" rel="noopener"><span><span class="k">E-mail</span><br><span class="v">alvinho.leal@live.com</span></span><span class="arr">↗</span></a><a class="crow" href="https://wa.me/5581993727854" target="_blank" rel="noopener"><span><span class="k">WhatsApp</span><br><span class="v">(81) 99372-7854</span></span><span class="arr">↗</span></a><a class="crow" href="https://linkedin.com/in/alvaro-leal" target="_blank" rel="noopener"><span><span class="k">LinkedIn</span><br><span class="v">/in/alvaro-leal</span></span><span class="arr">↗</span></a><a class="crow" href="https://github.com/alvarolealdel" target="_blank" rel="noopener"><span><span class="k">GitHub</span><br><span class="v">@alvarolealdel</span></span><span class="arr">↗</span></a></div>
   </div></section>
 </main>
 
 <footer><div class="wrap foot">
-  <span>© <span id="yr"></span> AL Software</span>
+  <span>© <span id="yr">2026</span> AL Software</span>
   <span>Recife · PE · Brasil</span>
 </div></footer>
 
 <script>
-  var SERVICES = [
-    { h:"Sistemas web & SaaS", p:"Plataformas sob medida, painéis administrativos e produtos multi-tenant." },
-    { h:"Aplicativos mobile", p:"Apps para Android e iOS com React Native, publicados nas lojas." },
-    { h:"Sites & landing pages", p:"Páginas rápidas, responsivas e fáceis de manter, com domínio próprio." },
-    { h:"Pagamentos & integrações", p:"Checkout, split de pagamentos, Pix, boleto e integrações com APIs de terceiros." },
-    { h:"Infra & publicação", p:"Deploy em nuvem (AWS, Netlify e mais), containers com Docker, monitoramento e operação em produção." },
-    { h:"Consultoria front-end & back-end", p:"Front-end, back-end e mobile com React, Angular, React Native, Java/Spring Boot, Node.js e outras stacks. Arquitetura, revisão de código, testes automatizados e evolução de legado." }
-  ];
-  var PRODUCTS = [
-    { n:"Stroly", tag:"No ar", live:true, p:"Plataforma SaaS de inscrições para acampamentos, retiros e eventos de igrejas: formulários configuráveis, controle de vagas, pagamentos e painel administrativo white-label.", stack:"React · TypeScript · Java · MySQL · AWS", href:"https://stroly.com.br" },
-    { n:"Pastorly", tag:"Produto", p:"Gestão de gabinete pastoral: agendamento e organização de atendimentos.", stack:"React · Java" }
-  ];
-  var STEPS = [
-    { h:"Conversa", p:"Entendemos o problema, o público e o que é sucesso para você." },
-    { h:"Escopo & protótipo", p:"Definimos o essencial e validamos com um protótipo antes de codar." },
-    { h:"Desenvolvimento", p:"Entregas em ciclos curtos, com versões testáveis ao longo do caminho." },
-    { h:"Publicação & suporte", p:"Colocamos no ar e seguimos acompanhando, corrigindo e evoluindo." }
-  ];
-</script>
-<script>
-  var CONTACTS = [
-    { k:"E-mail", v:"alvinho.leal@live.com", href:"mailto:alvinho.leal@live.com" },
-    { k:"WhatsApp", v:"(81) 99372-7854", href:"https://wa.me/5581993727854" },
-    { k:"LinkedIn", v:"/in/alvaro-leal", href:"https://linkedin.com/in/alvaro-leal" },
-    { k:"GitHub", v:"@alvarolealdel", href:"https://github.com/alvarolealdel" }
-  ];
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c];});}
-  function fill(id, items, tpl){ var el = document.getElementById(id); if (el) el.innerHTML = items.map(tpl).join(""); }
-
-  fill("contactList", CONTACTS, function(c){
-    return '<a class="crow" href="'+c.href+'" target="_blank" rel="noopener"><span><span class="k">'+esc(c.k)+'</span><br><span class="v">'+esc(c.v)+'</span></span><span class="arr">↗</span></a>';
-  });
-
   document.getElementById("yr").textContent = new Date().getFullYear();
 
   (function(){
@@ -278,18 +256,10 @@
       try { localStorage.setItem(KEY, next); } catch (e) {}
     });
   })();
-</script>
-<script>
-  fill("svcGrid", SERVICES, function(s, i){
-    return '<div class="svc"><span class="i">'+String(i+1).padStart(2,"0")+'</span><h3>'+esc(s.h)+'</h3><p>'+esc(s.p)+'</p></div>';
-  });
-  fill("prodGrid", PRODUCTS, function(p){
-    return '<div class="prod"><div class="prod__h"><h3>'+esc(p.n)+'</h3><span class="tag'+(p.live?' live':'')+'">'+esc(p.tag)+'</span></div>'
-      +'<p>'+esc(p.p)+'</p><div class="stack">'+esc(p.stack)+'</div>'
-      +(p.href?'<a class="more" href="'+p.href+'" target="_blank" rel="noopener">Conhecer ↗</a>':'')+'</div>';
-  });
-  fill("stepList", STEPS, function(s, i){
-    return '<li class="step"><div class="k">'+(i+1)+'</div><h3>'+esc(s.h)+'</h3><p>'+esc(s.p)+'</p></li>';
+
+  /* Guarda o idioma escolhido no switcher (lido pelo script do <head>). */
+  Array.prototype.forEach.call(document.querySelectorAll(".lang a[hreflang]"), function(a){
+    a.addEventListener("click", function(){ try { localStorage.setItem("alLang", a.getAttribute("data-lang")); } catch (e) {} });
   });
 </script>
 </body>

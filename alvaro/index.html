@@ -9,6 +9,10 @@
 <meta name="author" content="Álvaro Leal">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://al-software.com/alvaro/">
+<link rel="alternate" hreflang="pt-BR" href="https://al-software.com/alvaro/">
+<link rel="alternate" hreflang="en" href="https://al-software.com/en/alvaro/">
+<link rel="alternate" hreflang="es" href="https://al-software.com/es/alvaro/">
+<link rel="alternate" hreflang="x-default" href="https://al-software.com/alvaro/">
 <meta name="theme-color" content="#f1efe6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#140f11" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -18,6 +22,8 @@
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="AL Software">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
 <meta property="og:url" content="https://al-software.com/alvaro/">
 <meta property="og:title" content="Álvaro Leal · Fundador da AL Software">
 <meta property="og:description" content="Álvaro Leal, fundador da AL Software. Engenheiro de software (React, TypeScript, Java): skills, experiência, projetos e contato.">
@@ -30,7 +36,8 @@
 <meta name="twitter:title" content="Álvaro Leal · Fundador da AL Software">
 <meta name="twitter:description" content="Álvaro Leal, fundador da AL Software. Engenheiro de software (React, TypeScript, Java): skills, experiência, projetos e contato.">
 <meta name="twitter:image" content="https://al-software.com/assets/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://al-software.com/#org", "name": "AL Software", "url": "https://al-software.com/", "logo": "https://al-software.com/assets/icon-512.png", "image": "https://al-software.com/assets/og.png", "description": "Estúdio de desenvolvimento de software em Recife: sistemas web, SaaS, aplicativos e sites sob medida.", "email": "alvinho.leal@live.com", "telephone": "+55-81-99372-7854", "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "areaServed": "BR", "founder": {"@id": "https://al-software.com/alvaro/#person"}, "sameAs": ["https://github.com/AL-Tecnologia-e-Software"]}, {"@type": "Person", "@id": "https://al-software.com/alvaro/#person", "name": "Álvaro Leal de Lima", "alternateName": "Álvaro Leal", "url": "https://al-software.com/alvaro/", "jobTitle": "Engenheiro de Software", "worksFor": {"@id": "https://al-software.com/#org"}, "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "knowsAbout": ["React", "TypeScript", "Angular", "React Native", "Java", "Spring Boot", "Node.js", "Liferay DXP", "Jest", "Playwright"], "sameAs": ["https://linkedin.com/in/alvaro-leal", "https://github.com/alvarolealdel"]}, {"@type": "ProfilePage", "url": "https://al-software.com/alvaro/", "inLanguage": "pt-BR", "mainEntity": {"@id": "https://al-software.com/alvaro/#person"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://al-software.com/#org", "name": "AL Software", "url": "https://al-software.com/", "logo": "https://al-software.com/assets/icon-512.png", "image": "https://al-software.com/assets/og.png", "description": "Estúdio de desenvolvimento de software em Recife: sistemas web, SaaS, aplicativos e sites sob medida.", "email": "alvinho.leal@live.com", "telephone": "+55-81-99372-7854", "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "areaServed": "Worldwide", "founder": {"@id": "https://al-software.com/alvaro/#person"}, "sameAs": ["https://github.com/AL-Tecnologia-e-Software"]}, {"@type": "Person", "@id": "https://al-software.com/alvaro/#person", "name": "Álvaro Leal de Lima", "alternateName": "Álvaro Leal", "url": "https://al-software.com/alvaro/", "jobTitle": "Engenheiro de Software", "worksFor": {"@id": "https://al-software.com/#org"}, "address": {"@type": "PostalAddress", "addressLocality": "Recife", "addressRegion": "PE", "addressCountry": "BR"}, "knowsLanguage": ["pt", "en", "es"], "knowsAbout": ["React", "TypeScript", "Angular", "React Native", "Java", "Spring Boot", "Node.js", "Liferay DXP", "Jest", "Playwright"], "sameAs": ["https://linkedin.com/in/alvaro-leal", "https://github.com/alvarolealdel"]}, {"@type": "ProfilePage", "url": "https://al-software.com/alvaro/", "inLanguage": "pt-BR", "mainEntity": {"@id": "https://al-software.com/alvaro/#person"}}]}</script>
+<script>(function(){try{var l=localStorage.getItem('alLang'),p=location.pathname;if((l==='en'||l==='es')&&!/^\/(en|es)(\/|$)/.test(p))location.replace('/'+l+p+location.hash);}catch(e){}})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -74,7 +81,14 @@
   .barnav a { font-family: var(--mono); font-size: 0.74rem; font-weight: 500; text-decoration: none; padding: 0.35rem 0.5rem; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
   .barnav a:hover { background: var(--ink); color: var(--paper); }
   .tbtn { font-family: var(--mono); font-size: 0.72rem; font-weight: 700; border: 2.5px solid var(--line); background: var(--panel); color: var(--ink); padding: 0.3rem 0.55rem; cursor: pointer; text-transform: uppercase; }
-  @media (max-width: 720px) { .barnav a.hideable { display: none; } }
+  @media (max-width: 860px) { .barnav a.hideable { display: none; } }
+  @media (max-width: 480px) { .barnav a.hidesm { display: none; } }
+
+  /* language switcher */
+  .lang { display: flex; border: 2.5px solid var(--line); }
+  .barnav .lang a { font-weight: 700; font-size: 0.7rem; padding: 0.28rem 0.42rem; letter-spacing: 0.02em; }
+  .barnav .lang a + a { border-left: 2.5px solid var(--line); }
+  .barnav .lang a[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
 
   /* hero */
   .hero { padding-block: clamp(2.5rem, 7vw, 4.5rem) clamp(2rem, 5vw, 3rem); border-bottom: 3px solid var(--line); }
@@ -164,7 +178,8 @@
     <a class="hideable" href="#skills">Skills</a>
     <a class="hideable" href="#exp">Experiência</a>
     <a class="hideable" href="#projetos">Projetos</a>
-    <a href="#contato">Contato</a>
+    <a class="hidesm" href="#contato">Contato</a>
+    <span class="lang" role="group" aria-label="Idioma"><a href="/alvaro/" hreflang="pt-BR" lang="pt-BR" data-lang="pt" title="Português" aria-current="true">PT</a><a href="/en/alvaro/" hreflang="en" lang="en" data-lang="en" title="English">EN</a><a href="/es/alvaro/" hreflang="es" lang="es" data-lang="es" title="Español">ES</a></span>
     <button class="tbtn" id="theme" type="button" aria-label="Alternar tema">TEMA</button>
   </nav>
 </div></div>
@@ -189,17 +204,17 @@
 
   <section class="blk" id="skills"><div class="wrap">
     <div class="shead"><span class="n">02</span><h2>Skills</h2><span class="rule"></span></div>
-    <div class="skills" id="skillsGrid"></div>
+    <div class="skills"><div class="skill"><h3>Front-end</h3><div class="tags"><span>React.js</span><span>JavaScript</span><span>TypeScript</span><span>Angular</span><span>HTML5</span><span>CSS3</span><span>SCSS</span><span>Ionic</span></div></div><div class="skill"><h3>Testes</h3><div class="tags"><span>Jest</span><span>Playwright</span></div></div><div class="skill"><h3>Back-end</h3><div class="tags"><span>Java</span><span>Node.js</span><span>JSP</span><span>Freemarker</span></div></div><div class="skill"><h3>Plataforma</h3><div class="tags"><span>Liferay DXP (OOTB)</span></div></div><div class="skill"><h3>Ferramentas</h3><div class="tags"><span>Git</span><span>Docker</span><span>MySQL</span></div></div><div class="skill"><h3>Processos</h3><div class="tags"><span>Scrum</span><span>Kanban</span><span>SDLC</span></div></div></div>
   </div></section>
 
   <section class="blk" id="exp"><div class="wrap">
     <div class="shead"><span class="n">03</span><h2>Experiência</h2><span class="rule"></span></div>
-    <div id="jobs"></div>
+    <div><div class="job"><div class="job__top"><h3>Software Engineer</h3><span class="dt">Jul/2021, Atual</span></div><div class="co">Liferay Latin America</div><ul><li>Front-end na engenharia do produto e na consultoria, em projetos de clientes nacionais e no exterior.</li><li>React.js, JavaScript/TypeScript, HTML/CSS, Freemarker e Liferay OOTB, com testes em Jest e Playwright.</li><li>Versionamento com Git, ambientes conteinerizados com Docker e entregas em Scrum/Kanban.</li></ul></div><div class="job"><div class="job__top"><h3>Fundador &amp; Desenvolvedor</h3><span class="dt">2023, Atual</span></div><div class="co">AL Software</div><ul><li>Empresa própria de desenvolvimento de software. Principal produto: Stroly, plataforma SaaS de inscrições para acampamentos, retiros e eventos de igrejas.</li><li>Produto multi-tenant white-label construído de ponta a ponta: React/TypeScript no front-end, Java/MySQL no back-end, pagamentos, painel administrativo e deploy em AWS.</li><li>Atuação integral, do produto e da arquitetura ao desenvolvimento, publicação e operação em produção.</li></ul></div><div class="job"><div class="job__top"><h3>Desenvolvedor Front-end · Freelancer</h3><span class="dt">Out/2023, Mar/2024</span></div><div class="co">Igreja24horas</div><ul><li>Manutenção e novas features no site e no aplicativo, com Angular, SCSS e Ionic.</li><li>Migração de versões antigas do Angular/Ionic e correção de bugs em código legado.</li></ul></div></div>
   </div></section>
 
   <section class="blk" id="projetos"><div class="wrap">
     <div class="shead"><span class="n">04</span><h2>Projetos</h2><span class="rule"></span></div>
-    <div class="projects" id="projGrid"></div>
+    <div class="projects"><div class="proj"><div class="proj__h"><h3>Stroly</h3><span class="kind">AL Software</span></div><p>SaaS multi-tenant white-label para gestão de inscrições de eventos: formulários configuráveis, painel administrativo, controle de vagas e pagamentos.</p><div class="stack">React · TypeScript · Java · MySQL</div></div><div class="proj"><div class="proj__h"><h3>Pastorly</h3><span class="kind">AL Software</span></div><p>Sistema de gestão de gabinete pastoral, agendamento e organização de atendimentos.</p><div class="stack">React · Java</div></div><div class="proj"><div class="proj__h"><h3>Igreja24horas</h3><span class="kind">Freelance</span></div><p>Features e manutenção no site e no app, com migração de versões e correção de legado.</p><div class="stack">Angular · Ionic · SCSS</div></div><div class="proj"><div class="proj__h"><h3>Liferay</h3><span class="kind">Produto &amp; consultoria</span></div><p>Front-end na engenharia do produto e consultoria em projetos de clientes nacionais e internacionais.</p><div class="stack">React · TypeScript · Freemarker</div></div></div>
   </div></section>
 
   <section class="blk"><div class="wrap">
@@ -211,22 +226,11 @@
       </div>
       <div class="fact">
         <h3>Idiomas</h3>
-        <ul>
-          <li class="lang"><span>Português</span><b>Nativo</b></li>
-          <li class="lang"><span>Inglês</span><b>Avançado · C1</b></li>
-          <li class="lang"><span>Espanhol</span><b>Intermediário</b></li>
-        </ul>
+        <ul><li class="lang"><span>Português</span><b>Nativo</b></li><li class="lang"><span>Inglês</span><b>Avançado · C1</b></li><li class="lang"><span>Espanhol</span><b>Intermediário</b></li></ul>
       </div>
       <div class="fact wide">
         <h3>Certificações</h3>
-        <ul>
-          <li class="cert">Inglês Avançado (C1) <em>· Minds English School</em></li>
-          <li class="cert">Academias Java e Python <em>· Fuctura Tecnologia</em></li>
-          <li class="cert">React, JavaScript, TypeScript, Next.js <em>· Origamid</em></li>
-          <li class="cert">React, JavaScript, Node.js <em>· IGTI</em></li>
-          <li class="cert">JavaScript, Node.js <em>· Rocketseat</em></li>
-          <li class="cert">Jest <em>· Fábio Vedovelli</em></li>
-        </ul>
+        <ul><li class="cert">Inglês Avançado (C1) <em>· Minds English School</em></li><li class="cert">Academias Java e Python <em>· Fuctura Tecnologia</em></li><li class="cert">React, JavaScript, TypeScript, Next.js <em>· Origamid</em></li><li class="cert">React, JavaScript, Node.js <em>· IGTI</em></li><li class="cert">JavaScript, Node.js <em>· Rocketseat</em></li><li class="cert">Jest <em>· Fábio Vedovelli</em></li></ul>
       </div>
     </div>
   </div></section>
@@ -234,58 +238,16 @@
   <section class="blk contact" id="contato"><div class="wrap">
     <div class="shead"><span class="n">06</span><h2>Contato</h2><span class="rule"></span></div>
     <h2 class="big">Bora <em>construir</em> algo?</h2>
-    <div class="clist" id="contactList"></div>
+    <div class="clist"><a class="crow" href="mailto:alvinho.leal@live.com" target="_blank" rel="noopener"><span><span class="k">E-mail</span><br><span class="v">alvinho.leal@live.com</span></span><span class="arr">↗</span></a><a class="crow" href="https://wa.me/5581993727854" target="_blank" rel="noopener"><span><span class="k">WhatsApp</span><br><span class="v">(81) 99372-7854</span></span><span class="arr">↗</span></a><a class="crow" href="https://linkedin.com/in/alvaro-leal" target="_blank" rel="noopener"><span><span class="k">LinkedIn</span><br><span class="v">/in/alvaro-leal</span></span><span class="arr">↗</span></a><a class="crow" href="https://github.com/alvarolealdel" target="_blank" rel="noopener"><span><span class="k">GitHub</span><br><span class="v">@alvarolealdel</span></span><span class="arr">↗</span></a></div>
   </div></section>
 </main>
 
 <footer><div class="wrap foot">
-  <span>© <span id="yr"></span> Álvaro Leal de Lima · <a href="/">AL Software</a></span>
+  <span>© <span id="yr">2026</span> Álvaro Leal de Lima · <a href="/">AL Software</a></span>
   <span>Recife · PE · Brasil</span>
 </div></footer>
 
 <script>
-  var SKILLS = [
-    { h: "Front-end", t: ["React.js","JavaScript","TypeScript","Angular","HTML5","CSS3","SCSS","Ionic"] },
-    { h: "Testes", t: ["Jest","Playwright"] },
-    { h: "Back-end", t: ["Java","Node.js","JSP","Freemarker"] },
-    { h: "Plataforma", t: ["Liferay DXP (OOTB)"] },
-    { h: "Ferramentas", t: ["Git","Docker","MySQL"] },
-    { h: "Processos", t: ["Scrum","Kanban","SDLC"] }
-  ];
-  var JOBS = [
-    { role:"Software Engineer", co:"Liferay Latin America", dt:"Jul/2021, Atual", bullets:[
-      "Front-end na engenharia do produto e na consultoria, em projetos de clientes nacionais e no exterior.",
-      "React.js, JavaScript/TypeScript, HTML/CSS, Freemarker e Liferay OOTB, com testes em Jest e Playwright.",
-      "Versionamento com Git, ambientes conteinerizados com Docker e entregas em Scrum/Kanban." ] },
-    { role:"Fundador & Desenvolvedor", co:"AL Software", dt:"2023, Atual", bullets:[
-      "Empresa própria de desenvolvimento de software. Principal produto: Stroly, plataforma SaaS de inscrições para acampamentos, retiros e eventos de igrejas.",
-      "Produto multi-tenant white-label construído de ponta a ponta: React/TypeScript no front-end, Java/MySQL no back-end, pagamentos, painel administrativo e deploy em AWS.",
-      "Atuação integral, do produto e da arquitetura ao desenvolvimento, publicação e operação em produção." ] },
-    { role:"Desenvolvedor Front-end · Freelancer", co:"Igreja24horas", dt:"Out/2023, Mar/2024", bullets:[
-      "Manutenção e novas features no site e no aplicativo, com Angular, SCSS e Ionic.",
-      "Migração de versões antigas do Angular/Ionic e correção de bugs em código legado." ] }
-  ];
-  var PROJECTS = [
-    { n:"Stroly", kind:"AL Software", p:"SaaS multi-tenant white-label para gestão de inscrições de eventos: formulários configuráveis, painel administrativo, controle de vagas e pagamentos.", stack:"React · TypeScript · Java · MySQL" },
-    { n:"Pastorly", kind:"AL Software", p:"Sistema de gestão de gabinete pastoral, agendamento e organização de atendimentos.", stack:"React · Java" },
-    { n:"Igreja24horas", kind:"Freelance", p:"Features e manutenção no site e no app, com migração de versões e correção de legado.", stack:"Angular · Ionic · SCSS" },
-    { n:"Liferay", kind:"Produto & consultoria", p:"Front-end na engenharia do produto e consultoria em projetos de clientes nacionais e internacionais.", stack:"React · TypeScript · Freemarker" }
-  ];
-</script>
-<script>
-  var CONTACTS = [
-    { k:"E-mail", v:"alvinho.leal@live.com", href:"mailto:alvinho.leal@live.com" },
-    { k:"WhatsApp", v:"(81) 99372-7854", href:"https://wa.me/5581993727854" },
-    { k:"LinkedIn", v:"/in/alvaro-leal", href:"https://linkedin.com/in/alvaro-leal" },
-    { k:"GitHub", v:"@alvarolealdel", href:"https://github.com/alvarolealdel" }
-  ];
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c];});}
-  function fill(id, items, tpl){ var el = document.getElementById(id); if (el) el.innerHTML = items.map(tpl).join(""); }
-
-  fill("contactList", CONTACTS, function(c){
-    return '<a class="crow" href="'+c.href+'" target="_blank" rel="noopener"><span><span class="k">'+esc(c.k)+'</span><br><span class="v">'+esc(c.v)+'</span></span><span class="arr">↗</span></a>';
-  });
-
   document.getElementById("yr").textContent = new Date().getFullYear();
 
   (function(){
@@ -299,18 +261,10 @@
       try { localStorage.setItem(KEY, next); } catch (e) {}
     });
   })();
-</script>
-<script>
-  fill("skillsGrid", SKILLS, function(s){
-    return '<div class="skill"><h3>'+esc(s.h)+'</h3><div class="tags">'+s.t.map(function(t){return '<span>'+esc(t)+'</span>';}).join("")+'</div></div>';
-  });
-  fill("jobs", JOBS, function(j){
-    return '<div class="job"><div class="job__top"><h3>'+esc(j.role)+'</h3><span class="dt">'+esc(j.dt)+'</span></div>'
-      +'<div class="co">'+esc(j.co)+'</div><ul>'+j.bullets.map(function(b){return '<li>'+esc(b)+'</li>';}).join("")+'</ul></div>';
-  });
-  fill("projGrid", PROJECTS, function(p){
-    return '<div class="proj"><div class="proj__h"><h3>'+esc(p.n)+'</h3><span class="kind">'+esc(p.kind)+'</span></div>'
-      +'<p>'+esc(p.p)+'</p><div class="stack">'+esc(p.stack)+'</div></div>';
+
+  /* Guarda o idioma escolhido no switcher (lido pelo script do <head>). */
+  Array.prototype.forEach.call(document.querySelectorAll(".lang a[hreflang]"), function(a){
+    a.addEventListener("click", function(){ try { localStorage.setItem("alLang", a.getAttribute("data-lang")); } catch (e) {} });
   });
 </script>
 </body>
