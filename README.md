@@ -9,7 +9,9 @@ Site institucional da **AL Software**, estático, sem back-end e sem build no de
 ## Estrutura
 - `src/home.html`, `src/alvaro.html`: fonte editável de cada página.
 - `src/base.css`, `src/base.js`: estilo, tema e contatos compartilhados.
-- `build.py`: gera `index.html` e `alvaro/index.html` (auto-contidos) a partir de `src/`.
+- `build.py`: gera `index.html` e `alvaro/index.html` (auto-contidos) a partir de `src/`. Também é onde ficam
+  título, descrição, Open Graph e JSON-LD de cada página, e ele gera `sitemap.xml`, `robots.txt` e `site.webmanifest`.
+- `assets/`: `og.png` (1200x630) e ícones; `favicon.ico` fica na raiz.
 
 Os HTMLs gerados são commitados; o Netlify só serve os arquivos.
 
